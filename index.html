@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="calculator" aria-label="Simple calculator">
+        <div class="display" id="display" role="textbox" aria-readonly="true" aria-label="Calculator display">0</div>
+
+        <div class="buttons" role="group" aria-label="Calculator buttons">
+            <!-- Row 1 -->
+            <button class="btn function" data-action="clear" title="Clear (Esc)">C</button>
+            <button class="btn function" data-action="backspace" title="Backspace (Backspace)">⌫</button>
+            <button class="btn function" data-value="%" title="Percent">%</button>
+            <button class="btn operator" data-value="/" title="Divide">÷</button>
+
+            <!-- Row 2 -->
+            <button class="btn" data-value="7">7</button>
+            <button class="btn" data-value="8">8</button>
+            <button class="btn" data-value="9">9</button>
+            <button class="btn operator" data-value="*" title="Multiply">×</button>
+
+            <!-- Row 3 -->
+            <button class="btn" data-value="4">4</button>
+            <button class="btn" data-value="5">5</button>
+            <button class="btn" data-value="6">6</button>
+            <button class="btn operator" data-value="-" title="Subtract">−</button>
+
+            <!-- Row 4 -->
+            <button class="btn" data-value="1">1</button>
+            <button class="btn" data-value="2">2</button>
+            <button class="btn" data-value="3">3</button>
+            <button class="btn operator" data-value="+" title="Add">+</button>
+
+            <!-- Row 5 -->
+            <button class="btn" data-value="0" style="grid-column: span 2;">0</button>
+            <button class="btn" data-value=".">.</button>
+            <button class="btn equals" data-action="equals" title="Equals (Enter)">=</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
